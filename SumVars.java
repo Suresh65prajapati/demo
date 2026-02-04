@@ -5,5 +5,5 @@ public class SumVars {
     public static void main(String[] args) {
         SumVars obj = new SumVars();
         System.out.println("The sum of a and b is: " + obj.sum);
-    }
+ J   }
 }

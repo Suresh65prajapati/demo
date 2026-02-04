@@ -6,3 +6,7 @@ console.log(x*y);
 console.log(x/y);
 console.log(x%y);
 console.log(x**y);
+
+let a=10;
+a+=5;
+console.log(a);
