@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+int main() {
+    int age;           // Variable declaration
+    float salary;
+    char name[50];
+    
+    printf("Enter your name: ");
+    scanf("%s", name);  // Input string
+    
+    printf("Enter your age: ");
+    scanf("%d", &age);  // Input integer (Note: & sign)
+    
+    printf("Enter salary: ");
+    scanf("%f", &salary);  // Input float
+    
+    printf("\nName: %s\n", name);
+    printf("Age: %d\n", age);
+    printf("Salary: %.2f\n", salary);
+    
+    return 0;
+}
